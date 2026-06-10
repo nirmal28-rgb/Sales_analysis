@@ -1,0 +1,2 @@
+SELECT SUM(Profit) AS Total_Profit
+FROM sales_data;

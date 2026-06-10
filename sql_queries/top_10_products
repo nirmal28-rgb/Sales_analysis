@@ -1,0 +1,6 @@
+SELECT Sub_Category,
+       SUM(Sales) AS Total_Sales
+FROM sales_data
+GROUP BY Sub_Category
+ORDER BY Total_Sales DESC
+LIMIT 10;
